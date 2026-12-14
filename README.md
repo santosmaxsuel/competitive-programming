@@ -61,13 +61,6 @@ YES
 
 Para testar outro problema, substitua o caminho do arquivo `.cpp` e o nome do executável. Utilize o formato de entrada e saída especificado no respectivo enunciado.
 
-## 📚 Tópicos de estudo
-
-- Matemática e teoria dos números.
-- Vetores, strings e ordenação.
-- Algoritmos gulosos (greedy).
-- Simulação e implementação.
-- Entrada e saída eficiente.
 
 ## 📄 Licença
 
